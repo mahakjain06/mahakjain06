@@ -29,4 +29,4 @@ real projects, learning concepts deeply, and practising interview skills.
 📫 Connect With Me
 
 LinkedIn: https://www.linkedin.com/in/mahak06/
-Email: [APNA PROFESSIONAL EMAIL YAHAN LAGAO]
+Email:mahakjain197@gmail.com
