@@ -1,16 +1,32 @@
-## Hi there 👋
+Hi, I'm MAHAK JAIN 
+Final-year student and aspiring AI/ML Developer & Data Scientist.
+I build end-to-end machine learning projects — from data cleaning and
+analysis to model building and dashboards — and I focus on explaining
+every step clearly, like real company work.
 
-<!--
-**mahakjain06/mahakjain06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Currently Building
+Customer Churn Prediction & Retention Analytics
+  Predicting which customers may leave, why they may leave, and what
+  the business can do to retain them. (In progress — updated weekly)
 
-Here are some ideas to get you started:
+  
+🛠️ Skills
+Languages: Python, SQL
+Data Analysis: pandas, NumPy, Matplotlib, Seaborn
+Machine Learning: scikit-learn, XGBoost
+Tools: Git, GitHub, Jupyter Notebook, VS Code, Streamlit
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+🌱 Currently Learning
+Machine learning evaluation and feature engineering
+Model explainability
+Statistics for Data Science
+
+
+🎯 Goal
+To become a job-ready AI/ML Developer / Data Scientist by building
+real projects, learning concepts deeply, and practising interview skills.
+📫 Connect With Me
+
+LinkedIn: https://www.linkedin.com/in/mahak06/
+Email: [APNA PROFESSIONAL EMAIL YAHAN LAGAO]
